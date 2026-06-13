@@ -29,7 +29,7 @@ await messageBus.PublishAsync(new HelloMessage() { Message = "Hello" });
 		<Title>Microsoft.Extensions.DistributedMessage4RabbitMQ</Title>
 		<RootNamespace>Microsoft.Extensions.DistributedMessage4RabbitMQ</RootNamespace>
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>
-		<RepositoryUrl>https://github.com/wanchangxin-cn/DistributedMessage4RabbitMQ.git</RepositoryUrl>
+		<RepositoryUrl>https://github.com/wcx-cn/DistributedMessage4RabbitMQ.git</RepositoryUrl>
 		<RepositoryType>git</RepositoryType>
 		<GenerateDocumentationFile>True</GenerateDocumentationFile>
 		<PackageTags>DistributedMessage4RabbitMQ;RabbitMQ;DistributedEvent;RPC</PackageTags>
